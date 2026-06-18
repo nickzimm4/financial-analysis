@@ -1,0 +1,2391 @@
+{
+  "2021": {
+    "Revenue": {
+      "val": 26953000000,
+      "concept": "Revenue",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "CostOfSales": {
+      "val": 7219000000,
+      "concept": "CostOfSales",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "GrossProfit": {
+      "val": 19734000000,
+      "concept": "GrossProfit",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "SalesAndMarketing": {
+      "val": 6856000000,
+      "concept": "SalesAndMarketingExpense",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "Administrative": {
+      "val": 1187000000,
+      "concept": "AdministrativeExpense",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "RD": {
+      "val": 5270000000,
+      "concept": "ResearchAndDevelopmentExpense",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "OperatingIncome": {
+      "val": 6308000000,
+      "concept": "ProfitLossFromOperatingActivities",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "FinanceIncome": {
+      "val": 3123000000,
+      "concept": "FinanceIncome",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "FinanceCosts": {
+      "val": 945000000,
+      "concept": "FinanceCosts",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "EBT": {
+      "val": 8505000000,
+      "concept": "ProfitLossBeforeTax",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "IncomeTax": {
+      "val": 1682000000,
+      "concept": "IncomeTaxExpenseContinuingOperations",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "NetIncomeContinuing": {
+      "val": 6824000000,
+      "concept": "ProfitLossFromContinuingOperations",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "NetIncomeDiscontinued": {
+      "val": -1447000000,
+      "concept": "ProfitLossFromDiscontinuedOperations",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "NetIncome": {
+      "val": 5376000000,
+      "concept": "ProfitLoss",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "NetIncomeToParent": {
+      "val": 5256000000,
+      "concept": "ProfitLossAttributableToOwnersOfParent",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "NetIncomeToNCI": {
+      "val": 121000000,
+      "concept": "ProfitLossAttributableToNoncontrollingInterests",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "EPSBasic": {
+      "val": 4.46,
+      "concept": "BasicEarningsLossPerShare",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR/shares"
+    },
+    "EPSDiluted": {
+      "val": 4.46,
+      "concept": "DilutedEarningsLossPerShare",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR/shares"
+    },
+    "EPSBasicContinuing": {
+      "val": 5.45,
+      "concept": "BasicEarningsLossPerShareFromContinuingOperations",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR/shares"
+    },
+    "EPSDilutedContinuing": {
+      "val": 5.45,
+      "concept": "DilutedEarningsLossPerShareFromContinuingOperations",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR/shares"
+    },
+    "DilutedShares": {
+      "val": 1180000000,
+      "concept": "AdjustedWeightedAverageShares",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "shares"
+    },
+    "BasicShares": {
+      "val": 1180000000,
+      "concept": "WeightedAverageShares",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "shares"
+    },
+    "Cash": {
+      "val": 8898000000,
+      "concept": "CashAndCashEquivalents",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "TradeReceivables": {
+      "val": 6352000000,
+      "concept": "TradeAndOtherCurrentReceivables",
+      "provenance": [
+        "0001104659-23-027626",
+        "2023-03-02"
+      ],
+      "unit": "EUR"
+    },
+    "ContractAssets": {
+      "val": null,
+      "concept": "CurrentContractAssets",
+      "provenance": null,
+      "unit": "EUR"
+    },
+    "CurrentAssets": {
+      "val": 20044000000,
+      "concept": "CurrentAssets",
+      "provenance": [
+        "0001104659-23-027626",
+        "2023-03-02"
+      ],
+      "unit": "EUR"
+    },
+    "PPE": {
+      "val": 4977000000,
+      "concept": "PropertyPlantAndEquipment",
+      "provenance": [
+        "0001104659-23-027626",
+        "2023-03-02"
+      ],
+      "unit": "EUR"
+    },
+    "Goodwill": {
+      "val": 31089000000,
+      "concept": "Goodwill",
+      "provenance": [
+        "0001104659-23-027626",
+        "2023-03-02"
+      ],
+      "unit": "EUR"
+    },
+    "IntangiblesExGW": {
+      "val": 3965000000,
+      "concept": "IntangibleAssetsOtherThanGoodwill",
+      "provenance": [
+        "0001104659-23-027626",
+        "2023-03-02"
+      ],
+      "unit": "EUR"
+    },
+    "TotalAssets": {
+      "val": 71174000000,
+      "concept": "Assets",
+      "provenance": [
+        "0001104659-23-027626",
+        "2023-03-02"
+      ],
+      "unit": "EUR"
+    },
+    "TradePayables": {
+      "val": 1580000000,
+      "concept": "TradeAndOtherCurrentPayables",
+      "provenance": [
+        "0001104659-23-027626",
+        "2023-03-02"
+      ],
+      "unit": "EUR"
+    },
+    "CurrentLiabilities": {
+      "val": 16136000000,
+      "concept": "CurrentLiabilities",
+      "provenance": [
+        "0001104659-23-027626",
+        "2023-03-02"
+      ],
+      "unit": "EUR"
+    },
+    "NoncurrentLiabilities": {
+      "val": 13515000000,
+      "concept": "NoncurrentLiabilities",
+      "provenance": [
+        "0001104659-23-027626",
+        "2023-03-02"
+      ],
+      "unit": "EUR"
+    },
+    "Borrowings": {
+      "val": 13094000000,
+      "concept": "Borrowings",
+      "provenance": [
+        "0001104659-23-027626",
+        "2023-03-02"
+      ],
+      "unit": "EUR"
+    },
+    "LongtermBorrowings": {
+      "val": 9338000000,
+      "concept": "LongtermBorrowings",
+      "provenance": [
+        "0001104659-23-027626",
+        "2023-03-02"
+      ],
+      "unit": "EUR"
+    },
+    "ShorttermBorrowings": {
+      "val": null,
+      "concept": "ShorttermBorrowings",
+      "provenance": null,
+      "unit": "EUR"
+    },
+    "CurrentBorrowings": {
+      "val": 3755000000,
+      "concept": "CurrentBorrowingsAndCurrentPortionOfNoncurrentBorrowings",
+      "provenance": [
+        "0001104659-23-027626",
+        "2023-03-02"
+      ],
+      "unit": "EUR"
+    },
+    "LeaseLiabilities": {
+      "val": 2143000000,
+      "concept": "LeaseLiabilities",
+      "provenance": [
+        "0001104659-23-027626",
+        "2023-03-02"
+      ],
+      "unit": "EUR"
+    },
+    "TotalEquity": {
+      "val": 41523000000,
+      "concept": "Equity",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "EquityToParent": {
+      "val": 38853000000,
+      "concept": "EquityAttributableToOwnersOfParent",
+      "provenance": [
+        "0001104659-23-027626",
+        "2023-03-02"
+      ],
+      "unit": "EUR"
+    },
+    "NCI": {
+      "val": 2670000000,
+      "concept": "NoncontrollingInterests",
+      "provenance": [
+        "0001104659-23-027626",
+        "2023-03-02"
+      ],
+      "unit": "EUR"
+    },
+    "ContractLiabilitiesCurrent": {
+      "val": 4431000000,
+      "concept": "CurrentContractLiabilities",
+      "provenance": [
+        "0001104659-23-027626",
+        "2023-03-02"
+      ],
+      "unit": "EUR"
+    },
+    "CFO": {
+      "val": 6223000000,
+      "concept": "CashFlowsFromUsedInOperatingActivities",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "CFOContinuing": {
+      "val": 6182000000,
+      "concept": "CashFlowsFromUsedInOperatingActivitiesContinuingOperations",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "Capex": {
+      "val": 701000000,
+      "concept": "PurchaseOfPropertyPlantAndEquipmentIntangibleAssetsOtherThanGoodwillInvestmentPropertyAndOtherNoncurrentAssets",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "CFI": {
+      "val": -3063000000,
+      "concept": "CashFlowsFromUsedInInvestingActivities",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "CFF": {
+      "val": -56000000,
+      "concept": "CashFlowsFromUsedInFinancingActivities",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "Dividends": {
+      "val": 2271000000,
+      "concept": "DividendsPaid",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "DividendsToParent": {
+      "val": 2182000000,
+      "concept": "DividendsPaidToEquityHoldersOfParentClassifiedAsFinancingActivities",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "TreasuryRepurchases": {
+      "val": null,
+      "concept": "PurchaseOfTreasuryShares",
+      "provenance": null,
+      "unit": "EUR"
+    },
+    "DepreciationAmortization": {
+      "val": 1537000000,
+      "concept": "AdjustmentsForDepreciationAndAmortisationExpense",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "ShareBasedCompensation": {
+      "val": 1335000000,
+      "concept": "AdjustmentsForSharebasedPayments",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "RestructuringExpense": {
+      "val": 157000000,
+      "concept": "ExpenseOfRestructuringActivities",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "GainLossOnDisposalDiscOps": {
+      "val": 77000000,
+      "concept": "GainLossRecognisedOnMeasurementToFairValueLessCostsToSellOrOnDisposalOfAssetsOrDisposalGroupsConstitutingDiscontinuedOperation",
+      "provenance": [
+        "0001104659-23-027626",
+        "2023-03-02"
+      ],
+      "unit": "EUR"
+    }
+  },
+  "2022": {
+    "Revenue": {
+      "val": 29520000000,
+      "concept": "Revenue",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "CostOfSales": {
+      "val": 8038000000,
+      "concept": "CostOfSales",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "GrossProfit": {
+      "val": 21482000000,
+      "concept": "GrossProfit",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "SalesAndMarketing": {
+      "val": 7946000000,
+      "concept": "SalesAndMarketingExpense",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "Administrative": {
+      "val": 1289000000,
+      "concept": "AdministrativeExpense",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "RD": {
+      "val": 6080000000,
+      "concept": "ResearchAndDevelopmentExpense",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "OperatingIncome": {
+      "val": 5914000000,
+      "concept": "ProfitLossFromOperatingActivities",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "FinanceIncome": {
+      "val": 811000000,
+      "concept": "FinanceIncome",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "FinanceCosts": {
+      "val": 2200000000,
+      "concept": "FinanceCosts",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "EBT": {
+      "val": 4513000000,
+      "concept": "ProfitLossBeforeTax",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "IncomeTax": {
+      "val": 1446000000,
+      "concept": "IncomeTaxExpenseContinuingOperations",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "NetIncomeContinuing": {
+      "val": 3068000000,
+      "concept": "ProfitLossFromContinuingOperations",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "NetIncomeDiscontinued": {
+      "val": -1359000000,
+      "concept": "ProfitLossFromDiscontinuedOperations",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "NetIncome": {
+      "val": 1708000000,
+      "concept": "ProfitLoss",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "NetIncomeToParent": {
+      "val": 2284000000,
+      "concept": "ProfitLossAttributableToOwnersOfParent",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "NetIncomeToNCI": {
+      "val": -576000000,
+      "concept": "ProfitLossAttributableToNoncontrollingInterests",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "EPSBasic": {
+      "val": 1.95,
+      "concept": "BasicEarningsLossPerShare",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR/shares"
+    },
+    "EPSDiluted": {
+      "val": 1.94,
+      "concept": "DilutedEarningsLossPerShare",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR/shares"
+    },
+    "EPSBasicContinuing": {
+      "val": 2.8,
+      "concept": "BasicEarningsLossPerShareFromContinuingOperations",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR/shares"
+    },
+    "EPSDilutedContinuing": {
+      "val": 2.79,
+      "concept": "DilutedEarningsLossPerShareFromContinuingOperations",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR/shares"
+    },
+    "DilutedShares": {
+      "val": 1175000000,
+      "concept": "AdjustedWeightedAverageShares",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "shares"
+    },
+    "BasicShares": {
+      "val": 1170000000,
+      "concept": "WeightedAverageShares",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "shares"
+    },
+    "Cash": {
+      "val": 9008000000,
+      "concept": "CashAndCashEquivalents",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "TradeReceivables": {
+      "val": 6236000000,
+      "concept": "TradeAndOtherCurrentReceivables",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "ContractAssets": {
+      "val": null,
+      "concept": "CurrentContractAssets",
+      "provenance": null,
+      "unit": "EUR"
+    },
+    "CurrentAssets": {
+      "val": 18522000000,
+      "concept": "CurrentAssets",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "PPE": {
+      "val": 4934000000,
+      "concept": "PropertyPlantAndEquipment",
+      "provenance": [
+        "0001104659-23-027626",
+        "2023-03-02"
+      ],
+      "unit": "EUR"
+    },
+    "Goodwill": {
+      "val": 33077000000,
+      "concept": "Goodwill",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "IntangiblesExGW": {
+      "val": 3835000000,
+      "concept": "IntangibleAssetsOtherThanGoodwill",
+      "provenance": [
+        "0001104659-23-027626",
+        "2023-03-02"
+      ],
+      "unit": "EUR"
+    },
+    "TotalAssets": {
+      "val": 72159000000,
+      "concept": "Assets",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "TradePayables": {
+      "val": 2146000000,
+      "concept": "TradeAndOtherCurrentPayables",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "CurrentLiabilities": {
+      "val": 17453000000,
+      "concept": "CurrentLiabilities",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "NoncurrentLiabilities": {
+      "val": 11858000000,
+      "concept": "NoncurrentLiabilities",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "Borrowings": {
+      "val": 11764000000,
+      "concept": "Borrowings",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "LongtermBorrowings": {
+      "val": 7778000000,
+      "concept": "LongtermBorrowings",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "ShorttermBorrowings": {
+      "val": null,
+      "concept": "ShorttermBorrowings",
+      "provenance": null,
+      "unit": "EUR"
+    },
+    "CurrentBorrowings": {
+      "val": 3986000000,
+      "concept": "CurrentBorrowingsAndCurrentPortionOfNoncurrentBorrowings",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "LeaseLiabilities": {
+      "val": 2140000000,
+      "concept": "LeaseLiabilities",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "TotalEquity": {
+      "val": 42848000000,
+      "concept": "Equity",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "EquityToParent": {
+      "val": 40186000000,
+      "concept": "EquityAttributableToOwnersOfParent",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "NCI": {
+      "val": 2662000000,
+      "concept": "NoncontrollingInterests",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "ContractLiabilitiesCurrent": {
+      "val": 5309000000,
+      "concept": "CurrentContractLiabilities",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    },
+    "CFO": {
+      "val": 5647000000,
+      "concept": "CashFlowsFromUsedInOperatingActivities",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "CFOContinuing": {
+      "val": 5675000000,
+      "concept": "CashFlowsFromUsedInOperatingActivitiesContinuingOperations",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "Capex": {
+      "val": 877000000,
+      "concept": "PurchaseOfPropertyPlantAndEquipmentIntangibleAssetsOtherThanGoodwillInvestmentPropertyAndOtherNoncurrentAssets",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "CFI": {
+      "val": 667000000,
+      "concept": "CashFlowsFromUsedInInvestingActivities",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "CFF": {
+      "val": -6337000000,
+      "concept": "CashFlowsFromUsedInFinancingActivities",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "Dividends": {
+      "val": 2895000000,
+      "concept": "DividendsPaid",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "DividendsToParent": {
+      "val": 2865000000,
+      "concept": "DividendsPaidToEquityHoldersOfParentClassifiedAsFinancingActivities",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "TreasuryRepurchases": {
+      "val": 1500000000,
+      "concept": "PurchaseOfTreasuryShares",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "DepreciationAmortization": {
+      "val": 1569000000,
+      "concept": "AdjustmentsForDepreciationAndAmortisationExpense",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "ShareBasedCompensation": {
+      "val": 1431000000,
+      "concept": "AdjustmentsForSharebasedPayments",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "RestructuringExpense": {
+      "val": 138000000,
+      "concept": "ExpenseOfRestructuringActivities",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "GainLossOnDisposalDiscOps": {
+      "val": null,
+      "concept": "GainLossRecognisedOnMeasurementToFairValueLessCostsToSellOrOnDisposalOfAssetsOrDisposalGroupsConstitutingDiscontinuedOperation",
+      "provenance": null,
+      "unit": "EUR"
+    }
+  },
+  "2023": {
+    "Revenue": {
+      "val": 31207000000,
+      "concept": "Revenue",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "CostOfSales": {
+      "val": 8674000000,
+      "concept": "CostOfSales",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "GrossProfit": {
+      "val": 22534000000,
+      "concept": "GrossProfit",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "SalesAndMarketing": {
+      "val": 8828000000,
+      "concept": "SalesAndMarketingExpense",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "Administrative": {
+      "val": 1364000000,
+      "concept": "AdministrativeExpense",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "RD": {
+      "val": 6324000000,
+      "concept": "ResearchAndDevelopmentExpense",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "OperatingIncome": {
+      "val": 5799000000,
+      "concept": "ProfitLossFromOperatingActivities",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "FinanceIncome": {
+      "val": 857000000,
+      "concept": "FinanceIncome",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "FinanceCosts": {
+      "val": 1313000000,
+      "concept": "FinanceCosts",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "EBT": {
+      "val": 5341000000,
+      "concept": "ProfitLossBeforeTax",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "IncomeTax": {
+      "val": 1741000000,
+      "concept": "IncomeTaxExpenseContinuingOperations",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "NetIncomeContinuing": {
+      "val": 3600000000,
+      "concept": "ProfitLossFromContinuingOperations",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "NetIncomeDiscontinued": {
+      "val": 2363000000,
+      "concept": "ProfitLossFromDiscontinuedOperations",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "NetIncome": {
+      "val": 5964000000,
+      "concept": "ProfitLoss",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "NetIncomeToParent": {
+      "val": 6139000000,
+      "concept": "ProfitLossAttributableToOwnersOfParent",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "NetIncomeToNCI": {
+      "val": -175000000,
+      "concept": "ProfitLossAttributableToNoncontrollingInterests",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "EPSBasic": {
+      "val": 5.26,
+      "concept": "BasicEarningsLossPerShare",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR/shares"
+    },
+    "EPSDiluted": {
+      "val": 5.2,
+      "concept": "DilutedEarningsLossPerShare",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR/shares"
+    },
+    "EPSBasicContinuing": {
+      "val": 3.11,
+      "concept": "BasicEarningsLossPerShareFromContinuingOperations",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR/shares"
+    },
+    "EPSDilutedContinuing": {
+      "val": 3.08,
+      "concept": "DilutedEarningsLossPerShareFromContinuingOperations",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR/shares"
+    },
+    "DilutedShares": {
+      "val": 1180000000,
+      "concept": "AdjustedWeightedAverageShares",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "shares"
+    },
+    "BasicShares": {
+      "val": 1167000000,
+      "concept": "WeightedAverageShares",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "shares"
+    },
+    "Cash": {
+      "val": 8124000000,
+      "concept": "CashAndCashEquivalents",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "TradeReceivables": {
+      "val": 6322000000,
+      "concept": "TradeAndOtherCurrentReceivables",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "ContractAssets": {
+      "val": null,
+      "concept": "CurrentContractAssets",
+      "provenance": null,
+      "unit": "EUR"
+    },
+    "CurrentAssets": {
+      "val": 20571000000,
+      "concept": "CurrentAssets",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "PPE": {
+      "val": null,
+      "concept": "PropertyPlantAndEquipment",
+      "provenance": null,
+      "unit": "EUR"
+    },
+    "Goodwill": {
+      "val": 29081000000,
+      "concept": "Goodwill",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "IntangiblesExGW": {
+      "val": 2505000000,
+      "concept": "IntangibleAssetsOtherThanGoodwill",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "TotalAssets": {
+      "val": 68331000000,
+      "concept": "Assets",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "TradePayables": {
+      "val": 1783000000,
+      "concept": "TradeAndOtherCurrentPayables",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "CurrentLiabilities": {
+      "val": 14641000000,
+      "concept": "CurrentLiabilities",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "NoncurrentLiabilities": {
+      "val": 10284000000,
+      "concept": "NoncurrentLiabilities",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "Borrowings": {
+      "val": 7755000000,
+      "concept": "Borrowings",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "LongtermBorrowings": {
+      "val": 6612000000,
+      "concept": "LongtermBorrowings",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "ShorttermBorrowings": {
+      "val": null,
+      "concept": "ShorttermBorrowings",
+      "provenance": null,
+      "unit": "EUR"
+    },
+    "CurrentBorrowings": {
+      "val": 1143000000,
+      "concept": "CurrentBorrowingsAndCurrentPortionOfNoncurrentBorrowings",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "LeaseLiabilities": {
+      "val": 1621000000,
+      "concept": "LeaseLiabilities",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "TotalEquity": {
+      "val": 43406000000,
+      "concept": "Equity",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "EquityToParent": {
+      "val": 43157000000,
+      "concept": "EquityAttributableToOwnersOfParent",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "NCI": {
+      "val": 249000000,
+      "concept": "NoncontrollingInterests",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "ContractLiabilitiesCurrent": {
+      "val": 4975000000,
+      "concept": "CurrentContractLiabilities",
+      "provenance": [
+        "0001104659-25-017815",
+        "2025-02-27"
+      ],
+      "unit": "EUR"
+    },
+    "CFO": {
+      "val": 6246000000,
+      "concept": "CashFlowsFromUsedInOperatingActivities",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "CFOContinuing": {
+      "val": 6134000000,
+      "concept": "CashFlowsFromUsedInOperatingActivitiesContinuingOperations",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "Capex": {
+      "val": 785000000,
+      "concept": "PurchaseOfPropertyPlantAndEquipmentIntangibleAssetsOtherThanGoodwillInvestmentPropertyAndOtherNoncurrentAssets",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "CFI": {
+      "val": 1389000000,
+      "concept": "CashFlowsFromUsedInInvestingActivities",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "CFF": {
+      "val": -8131000000,
+      "concept": "CashFlowsFromUsedInFinancingActivities",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "Dividends": {
+      "val": 2417000000,
+      "concept": "DividendsPaid",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "DividendsToParent": {
+      "val": 2395000000,
+      "concept": "DividendsPaidToEquityHoldersOfParentClassifiedAsFinancingActivities",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "TreasuryRepurchases": {
+      "val": 968000000,
+      "concept": "PurchaseOfTreasuryShares",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "DepreciationAmortization": {
+      "val": 1373000000,
+      "concept": "AdjustmentsForDepreciationAndAmortisationExpense",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "ShareBasedCompensation": {
+      "val": 2220000000,
+      "concept": "AdjustmentsForSharebasedPayments",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "RestructuringExpense": {
+      "val": 215000000,
+      "concept": "ExpenseOfRestructuringActivities",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "GainLossOnDisposalDiscOps": {
+      "val": 77000000,
+      "concept": "GainLossRecognisedOnMeasurementToFairValueLessCostsToSellOrOnDisposalOfAssetsOrDisposalGroupsConstitutingDiscontinuedOperation",
+      "provenance": [
+        "0001104659-24-029038",
+        "2024-02-29"
+      ],
+      "unit": "EUR"
+    }
+  },
+  "2024": {
+    "Revenue": {
+      "val": 34176000000,
+      "concept": "Revenue",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "CostOfSales": {
+      "val": 9243000000,
+      "concept": "CostOfSales",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "GrossProfit": {
+      "val": 24932000000,
+      "concept": "GrossProfit",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "SalesAndMarketing": {
+      "val": 9090000000,
+      "concept": "SalesAndMarketingExpense",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "Administrative": {
+      "val": 1435000000,
+      "concept": "AdministrativeExpense",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "RD": {
+      "val": 6514000000,
+      "concept": "ResearchAndDevelopmentExpense",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "OperatingIncome": {
+      "val": 4665000000,
+      "concept": "ProfitLossFromOperatingActivities",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "FinanceIncome": {
+      "val": 1429000000,
+      "concept": "FinanceIncome",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "FinanceCosts": {
+      "val": 1031000000,
+      "concept": "FinanceCosts",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "EBT": {
+      "val": 4764000000,
+      "concept": "ProfitLossBeforeTax",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "IncomeTax": {
+      "val": 1614000000,
+      "concept": "IncomeTaxExpenseContinuingOperations",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "NetIncomeContinuing": {
+      "val": 3150000000,
+      "concept": "ProfitLossFromContinuingOperations",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "NetIncomeDiscontinued": {
+      "val": 0,
+      "concept": "ProfitLossFromDiscontinuedOperations",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "NetIncome": {
+      "val": 3150000000,
+      "concept": "ProfitLoss",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "NetIncomeToParent": {
+      "val": 3124000000,
+      "concept": "ProfitLossAttributableToOwnersOfParent",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "NetIncomeToNCI": {
+      "val": 26000000,
+      "concept": "ProfitLossAttributableToNoncontrollingInterests",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "EPSBasic": {
+      "val": 2.68,
+      "concept": "BasicEarningsLossPerShare",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR/shares"
+    },
+    "EPSDiluted": {
+      "val": 2.65,
+      "concept": "DilutedEarningsLossPerShare",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR/shares"
+    },
+    "EPSBasicContinuing": {
+      "val": 2.68,
+      "concept": "BasicEarningsLossPerShareFromContinuingOperations",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR/shares"
+    },
+    "EPSDilutedContinuing": {
+      "val": 2.65,
+      "concept": "DilutedEarningsLossPerShareFromContinuingOperations",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR/shares"
+    },
+    "DilutedShares": {
+      "val": 1180000000,
+      "concept": "AdjustedWeightedAverageShares",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "shares"
+    },
+    "BasicShares": {
+      "val": 1166000000,
+      "concept": "WeightedAverageShares",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "shares"
+    },
+    "Cash": {
+      "val": 9609000000,
+      "concept": "CashAndCashEquivalents",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "TradeReceivables": {
+      "val": 6774000000,
+      "concept": "TradeAndOtherCurrentReceivables",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "ContractAssets": {
+      "val": null,
+      "concept": "CurrentContractAssets",
+      "provenance": null,
+      "unit": "EUR"
+    },
+    "CurrentAssets": {
+      "val": 21401000000,
+      "concept": "CurrentAssets",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "PPE": {
+      "val": null,
+      "concept": "PropertyPlantAndEquipment",
+      "provenance": null,
+      "unit": "EUR"
+    },
+    "Goodwill": {
+      "val": 31264000000,
+      "concept": "Goodwill",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "IntangiblesExGW": {
+      "val": 2706000000,
+      "concept": "IntangibleAssetsOtherThanGoodwill",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "TotalAssets": {
+      "val": 74237000000,
+      "concept": "Assets",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "TradePayables": {
+      "val": 1988000000,
+      "concept": "TradeAndOtherCurrentPayables",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "CurrentLiabilities": {
+      "val": 19082000000,
+      "concept": "CurrentLiabilities",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "NoncurrentLiabilities": {
+      "val": 9349000000,
+      "concept": "NoncurrentLiabilities",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "Borrowings": {
+      "val": 9385000000,
+      "concept": "Borrowings",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "LongtermBorrowings": {
+      "val": 5746000000,
+      "concept": "LongtermBorrowings",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "ShorttermBorrowings": {
+      "val": null,
+      "concept": "ShorttermBorrowings",
+      "provenance": null,
+      "unit": "EUR"
+    },
+    "CurrentBorrowings": {
+      "val": 3639000000,
+      "concept": "CurrentBorrowingsAndCurrentPortionOfNoncurrentBorrowings",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "LeaseLiabilities": {
+      "val": 1715000000,
+      "concept": "LeaseLiabilities",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "TotalEquity": {
+      "val": 45806000000,
+      "concept": "Equity",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "EquityToParent": {
+      "val": 45438000000,
+      "concept": "EquityAttributableToOwnersOfParent",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "NCI": {
+      "val": 368000000,
+      "concept": "NoncontrollingInterests",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "ContractLiabilitiesCurrent": {
+      "val": 5978000000,
+      "concept": "CurrentContractLiabilities",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "CFO": {
+      "val": 5207000000,
+      "concept": "CashFlowsFromUsedInOperatingActivities",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "CFOContinuing": {
+      "val": 5207000000,
+      "concept": "CashFlowsFromUsedInOperatingActivitiesContinuingOperations",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "Capex": {
+      "val": 797000000,
+      "concept": "PurchaseOfPropertyPlantAndEquipmentIntangibleAssetsOtherThanGoodwillInvestmentPropertyAndOtherNoncurrentAssets",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "CFI": {
+      "val": -93000000,
+      "concept": "CashFlowsFromUsedInInvestingActivities",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "CFF": {
+      "val": -3961000000,
+      "concept": "CashFlowsFromUsedInFinancingActivities",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "Dividends": {
+      "val": 2566000000,
+      "concept": "DividendsPaid",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "DividendsToParent": {
+      "val": 2565000000,
+      "concept": "DividendsPaidToEquityHoldersOfParentClassifiedAsFinancingActivities",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "TreasuryRepurchases": {
+      "val": 2108000000,
+      "concept": "PurchaseOfTreasuryShares",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "DepreciationAmortization": {
+      "val": 1280000000,
+      "concept": "AdjustmentsForDepreciationAndAmortisationExpense",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "ShareBasedCompensation": {
+      "val": 2385000000,
+      "concept": "AdjustmentsForSharebasedPayments",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "RestructuringExpense": {
+      "val": 3144000000,
+      "concept": "ExpenseOfRestructuringActivities",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "GainLossOnDisposalDiscOps": {
+      "val": null,
+      "concept": "GainLossRecognisedOnMeasurementToFairValueLessCostsToSellOrOnDisposalOfAssetsOrDisposalGroupsConstitutingDiscontinuedOperation",
+      "provenance": null,
+      "unit": "EUR"
+    }
+  },
+  "2025": {
+    "Revenue": {
+      "val": 36800000000,
+      "concept": "Revenue",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "CostOfSales": {
+      "val": 9986000000,
+      "concept": "CostOfSales",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "GrossProfit": {
+      "val": 26814000000,
+      "concept": "GrossProfit",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "SalesAndMarketing": {
+      "val": 8879000000,
+      "concept": "SalesAndMarketingExpense",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "Administrative": {
+      "val": 1633000000,
+      "concept": "AdministrativeExpense",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "RD": {
+      "val": 6633000000,
+      "concept": "ResearchAndDevelopmentExpense",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "OperatingIncome": {
+      "val": 9617000000,
+      "concept": "ProfitLossFromOperatingActivities",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "FinanceIncome": {
+      "val": 1911000000,
+      "concept": "FinanceIncome",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "FinanceCosts": {
+      "val": 1377000000,
+      "concept": "FinanceCosts",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "EBT": {
+      "val": 10270000000,
+      "concept": "ProfitLossBeforeTax",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "IncomeTax": {
+      "val": 2944000000,
+      "concept": "IncomeTaxExpenseContinuingOperations",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "NetIncomeContinuing": {
+      "val": 7326000000,
+      "concept": "ProfitLossFromContinuingOperations",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "NetIncomeDiscontinued": {
+      "val": 0,
+      "concept": "ProfitLossFromDiscontinuedOperations",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "NetIncome": {
+      "val": 7326000000,
+      "concept": "ProfitLoss",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "NetIncomeToParent": {
+      "val": 7161000000,
+      "concept": "ProfitLossAttributableToOwnersOfParent",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "NetIncomeToNCI": {
+      "val": 165000000,
+      "concept": "ProfitLossAttributableToNoncontrollingInterests",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "EPSBasic": {
+      "val": 6.14,
+      "concept": "BasicEarningsLossPerShare",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR/shares"
+    },
+    "EPSDiluted": {
+      "val": 6.1,
+      "concept": "DilutedEarningsLossPerShare",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR/shares"
+    },
+    "EPSBasicContinuing": {
+      "val": 6.14,
+      "concept": "BasicEarningsLossPerShareFromContinuingOperations",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR/shares"
+    },
+    "EPSDilutedContinuing": {
+      "val": 6.1,
+      "concept": "DilutedEarningsLossPerShareFromContinuingOperations",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR/shares"
+    },
+    "DilutedShares": {
+      "val": 1175000000,
+      "concept": "AdjustedWeightedAverageShares",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "shares"
+    },
+    "BasicShares": {
+      "val": 1166000000,
+      "concept": "WeightedAverageShares",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "shares"
+    },
+    "Cash": {
+      "val": 8220000000,
+      "concept": "CashAndCashEquivalents",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "TradeReceivables": {
+      "val": 6675000000,
+      "concept": "TradeAndOtherCurrentReceivables",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "ContractAssets": {
+      "val": null,
+      "concept": "CurrentContractAssets",
+      "provenance": null,
+      "unit": "EUR"
+    },
+    "CurrentAssets": {
+      "val": 20256000000,
+      "concept": "CurrentAssets",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "PPE": {
+      "val": null,
+      "concept": "PropertyPlantAndEquipment",
+      "provenance": null,
+      "unit": "EUR"
+    },
+    "Goodwill": {
+      "val": 29014000000,
+      "concept": "Goodwill",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "IntangiblesExGW": {
+      "val": 2282000000,
+      "concept": "IntangibleAssetsOtherThanGoodwill",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "TotalAssets": {
+      "val": 70362000000,
+      "concept": "Assets",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "TradePayables": {
+      "val": 2431000000,
+      "concept": "TradeAndOtherCurrentPayables",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "CurrentLiabilities": {
+      "val": 17416000000,
+      "concept": "CurrentLiabilities",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "NoncurrentLiabilities": {
+      "val": 7873000000,
+      "concept": "NoncurrentLiabilities",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "Borrowings": {
+      "val": 6150000000,
+      "concept": "Borrowings",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "LongtermBorrowings": {
+      "val": 4550000000,
+      "concept": "LongtermBorrowings",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "ShorttermBorrowings": {
+      "val": null,
+      "concept": "ShorttermBorrowings",
+      "provenance": null,
+      "unit": "EUR"
+    },
+    "CurrentBorrowings": {
+      "val": 1600000000,
+      "concept": "CurrentBorrowingsAndCurrentPortionOfNoncurrentBorrowings",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "LeaseLiabilities": {
+      "val": 1684000000,
+      "concept": "LeaseLiabilities",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "TotalEquity": {
+      "val": 45073000000,
+      "concept": "Equity",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "EquityToParent": {
+      "val": 44586000000,
+      "concept": "EquityAttributableToOwnersOfParent",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "NCI": {
+      "val": 488000000,
+      "concept": "NoncontrollingInterests",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "ContractLiabilitiesCurrent": {
+      "val": 6581000000,
+      "concept": "CurrentContractLiabilities",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "CFO": {
+      "val": 9156000000,
+      "concept": "CashFlowsFromUsedInOperatingActivities",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "CFOContinuing": {
+      "val": 9156000000,
+      "concept": "CashFlowsFromUsedInOperatingActivitiesContinuingOperations",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "Capex": {
+      "val": 739000000,
+      "concept": "PurchaseOfPropertyPlantAndEquipmentIntangibleAssetsOtherThanGoodwillInvestmentPropertyAndOtherNoncurrentAssets",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "CFI": {
+      "val": -965000000,
+      "concept": "CashFlowsFromUsedInInvestingActivities",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "CFF": {
+      "val": -8745000000,
+      "concept": "CashFlowsFromUsedInFinancingActivities",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "Dividends": {
+      "val": 2746000000,
+      "concept": "DividendsPaid",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "DividendsToParent": {
+      "val": 2743000000,
+      "concept": "DividendsPaidToEquityHoldersOfParentClassifiedAsFinancingActivities",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "TreasuryRepurchases": {
+      "val": 1916000000,
+      "concept": "PurchaseOfTreasuryShares",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "DepreciationAmortization": {
+      "val": 1311000000,
+      "concept": "AdjustmentsForDepreciationAndAmortisationExpense",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "ShareBasedCompensation": {
+      "val": 1695000000,
+      "concept": "AdjustmentsForSharebasedPayments",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "RestructuringExpense": {
+      "val": 3000000,
+      "concept": "ExpenseOfRestructuringActivities",
+      "provenance": [
+        "0001104659-26-020058",
+        "2026-02-26"
+      ],
+      "unit": "EUR"
+    },
+    "GainLossOnDisposalDiscOps": {
+      "val": null,
+      "concept": "GainLossRecognisedOnMeasurementToFairValueLessCostsToSellOrOnDisposalOfAssetsOrDisposalGroupsConstitutingDiscontinuedOperation",
+      "provenance": null,
+      "unit": "EUR"
+    }
+  }
+}

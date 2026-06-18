@@ -1,0 +1,70 @@
+{
+  "cik": "0001559432",
+  "company": "TXO Partners, L.P.",
+  "filings": [
+    {
+      "accession": "0001193125-26-204137",
+      "filingDate": "2026-05-04",
+      "reportDate": "2026-03-31",
+      "primaryDoc": "txo-20260331.htm",
+      "localPath": "2026-03-31_0001193125-26-204137.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559432/000119312526204137/txo-20260331.htm"
+    },
+    {
+      "accession": "0001559432-25-000108",
+      "filingDate": "2025-11-04",
+      "reportDate": "2025-09-30",
+      "primaryDoc": "txo-20250930.htm",
+      "localPath": "2025-09-30_0001559432-25-000108.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559432/000155943225000108/txo-20250930.htm"
+    },
+    {
+      "accession": "0001559432-25-000098",
+      "filingDate": "2025-08-05",
+      "reportDate": "2025-06-30",
+      "primaryDoc": "txo-20250630.htm",
+      "localPath": "2025-06-30_0001559432-25-000098.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559432/000155943225000098/txo-20250630.htm"
+    },
+    {
+      "accession": "0001559432-25-000062",
+      "filingDate": "2025-05-01",
+      "reportDate": "2025-03-31",
+      "primaryDoc": "txo-20250331.htm",
+      "localPath": "2025-03-31_0001559432-25-000062.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559432/000155943225000062/txo-20250331.htm"
+    },
+    {
+      "accession": "0001559432-24-000052",
+      "filingDate": "2024-11-05",
+      "reportDate": "2024-09-30",
+      "primaryDoc": "txo-20240930.htm",
+      "localPath": "2024-09-30_0001559432-24-000052.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559432/000155943224000052/txo-20240930.htm"
+    },
+    {
+      "accession": "0001559432-24-000045",
+      "filingDate": "2024-08-06",
+      "reportDate": "2024-06-30",
+      "primaryDoc": "txo-20240630.htm",
+      "localPath": "2024-06-30_0001559432-24-000045.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559432/000155943224000045/txo-20240630.htm"
+    },
+    {
+      "accession": "0001559432-24-000020",
+      "filingDate": "2024-05-07",
+      "reportDate": "2024-03-31",
+      "primaryDoc": "txo-20240331.htm",
+      "localPath": "2024-03-31_0001559432-24-000020.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559432/000155943224000020/txo-20240331.htm"
+    },
+    {
+      "accession": "0001559432-23-000037",
+      "filingDate": "2023-11-07",
+      "reportDate": "2023-09-30",
+      "primaryDoc": "txo-20230930.htm",
+      "localPath": "2023-09-30_0001559432-23-000037.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559432/000155943223000037/txo-20230930.htm"
+    }
+  ]
+}

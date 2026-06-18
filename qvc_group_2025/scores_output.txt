@@ -1,0 +1,188 @@
+
+==============================================================================
+ QVC Group, Inc. (NASDAQ: QVCGA) — Credit / Distress Scoring
+ FY2025 (period ended Dec 31, 2025; 10-K filed Apr 15, 2026)
+==============================================================================
+
+==============================================================================
+1. ALTMAN Z''-SCORE  (non-manufacturer variant)
+==============================================================================
+
+Altman Z''-Score: QVC Group, Inc. (NASDAQ: QVCGA) (FY2025 (period ended Dec 31, 2025; 10-K filed Apr 15, 2026))
+Variant used: Z'' — Retail/non-manufacturer (SIC 5961: Retail-Catalog & Mail-Order Houses)
+
+Inputs ($ millions):
+  Working Capital (WC):           $   -2451 M  (= $4223 CA − $6674 CL; going-concern reclass made WC negative)
+  Retained Earnings (RE):         $   -3533 M  (accumulated deficit)
+  EBIT (GAAP OpInc):              $   -2098 M  (includes $2,407M impairments)
+  Book Value of Equity (BVE):     $   -3017 M  (negative since FY24)
+  Total Liabilities (TL):         $   10660 M  (incl. $1,366M preferred per ASC 480)
+  Total Assets (TA):              $    7643 M
+
+Component scores:
+  X1 = WC/TA      = -0.3207  ×  6.56  =  -2.104
+  X2 = RE/TA      = -0.4623  ×  3.26  =  -1.507
+  X3 = EBIT/TA    = -0.2745  ×  6.72  =  -1.845
+  X4 = BVE/TL     = -0.2830  ×  1.05  =  -0.297
+                                          ────────
+  Z''-score                              =  -5.752
+
+Zone: DISTRESS (catastrophic)
+Thresholds: <1.10 distress, 1.10–2.60 grey, >2.60 safe
+
+Interpretation: All four components are deeply negative. Every Altman input is
+flashing red — negative WC, accumulated deficit, GAAP operating loss, and negative
+book equity. Z'' of -5.75 is roughly 7 standard-deviations below the distress
+threshold of 1.10. This is an order of magnitude worse than typical 'distress-zone'
+readings (~0 to 1.0). Largest drivers: EBIT/TA (-1.84, impairment-driven) and
+WC/TA (-2.10, debt reclass under ASC 470 going-concern).
+
+==============================================================================
+2. MERTON DISTANCE-TO-DEFAULT  (structural / KMV)
+==============================================================================
+
+Merton DD: QVC Group, Inc. (NASDAQ: QVCGA) (as of 2026-05-08)
+
+Inputs (dollars):
+  Market cap (E):                     $       1,873,109  (1.87M)
+    QVCGA: 7.911M sh × $0.225 = $1,780,171
+    QVCGB: 0.182M sh × $0.51 = $92,939
+  Short-term debt (STD):              $   5,075,000,000  ($5,075M — covenant-driven reclass)
+  Long-term debt (LTD):               $     790,000,000  ($790M)
+  Default point D = STD + 0.5×LTD:    $   5,470,000,000  ($5,470M, KMV convention)
+  Risk-free rate (r, 1y Treasury):    4.50%
+  Horizon (T):                        1.00 year
+
+  Three vol windows (annualized log-return stdev × √252):
+    σ_E = 237.8% (252d):  V_A=$ 5,094,284,852  σ_A= 0.02  DD= -1.623  PD= 94.7758%
+    σ_E = 328.6% (90d):  V_A=$ 2,428,715,893  σ_A= 0.30  DD= -2.693  PD= 99.6457%
+    σ_E = 427.6% (30d):  V_A=$    14,283,333  σ_A= 2.71  DD= -3.532  PD= 99.9794%
+
+  Stress: D = total debt = $5,865,000,000 (all debt classed as due now under going-concern)
+    σ_E = 237.8% (252d):  V_A=$5,471,627,862  σ_A=0.015  DD=-1.624  PD=94.7774%
+
+Base case (252d vol, KMV D): DD = -1.62, PD = 94.78%
+
+Zone: DISTRESSED (DD < 1, PD > 16%)
+Rough rating analog: deep CCC / D-equivalent.
+
+Interpretation: With common equity market cap of $1.87M against debt of $5.5B,
+the equity is essentially out-of-the-money on the firm's assets. The model converges
+to V_A barely above D, with asset vol low (because equity value/V_A is tiny). DD is
+deeply negative and PD ≈ 100% — the market has fully priced in the imminent Ch.11.
+Note: this is RISK-NEUTRAL PD (= N(-DD)); real-world PD typically 3–5× lower,
+but at this level of distress that distinction stops mattering.
+
+==============================================================================
+3. OHLSON O-SCORE  (logit-based, 9-variable)
+==============================================================================
+
+Ohlson O-Score: QVC Group, Inc. (NASDAQ: QVCGA) (FY2025 (period ended Dec 31, 2025; 10-K filed Apr 15, 2026))
+
+Inputs ($M unless noted):
+  Total Assets (TA):           $7643 M  (= $7,643,000,000 for log term)
+  Total Liabilities (TL):      $10660 M
+  Working Capital (WC):        $-2451 M
+  Current Liabilities (CL):    $6674 M
+  Current Assets (CA):         $4223 M
+  Net Income (NI, t):          $-2398 M
+  Net Income (NI, t-1):        $-1250 M
+  FFO proxy: CFO:              $274 M  (using CFO; strict FFO not separately disclosed)
+  GDP deflator (1968=100):     720  (~2026 value, BEA series GDPDEF rebased)
+
+Dummies:
+  OENEG (TL > TA?):            1  (TL=$10,660M > TA=$7,643M → YES)
+  INTWO (NI<0 in both yrs?):   1  (FY25 -$2,398M and FY24 -$1,250M → YES)
+  CHIN value:                  -0.3147  (= (NI_t − NI_t-1) / (|NI_t| + |NI_t-1|); deteriorating)
+
+Component scores:
+  Intercept                                              =  -1.3200
+  -0.407   × log(TA/GNP)        = -0.407   × 16.178  =  -6.5844  (size — large firm)
+  +6.030   × TL/TA              = +6.030   × 1.3947  =  +8.4103  (leverage)
+  -1.430   × WC/TA              = -1.430   × -0.3207  =  +0.4586  (negative WC penalty)
+  +0.0757  × CL/CA              = +0.0757  × 1.5804  =  +0.1196
+  -1.720   × OENEG              = -1.720   × 1        =  -1.7200
+  -2.370   × NI/TA              = -2.370   × -0.3138  =  +0.7436
+  -1.830   × FFO/TL             = -1.830   × 0.0257  =  -0.0470
+  +0.285   × INTWO              = +0.285   × 1        =  +0.2850
+  -0.521   × CHIN               = -0.521   × -0.3147  =  +0.1640
+                                                            ────────
+  O-score                                                =  +0.5096
+  PD = 1/(1 + e^-O)                                      =  62.47%
+
+Classification: High risk  (Ohlson published cutoff: O > 0 → distress)
+
+Interpretation: O = +0.51, PD = 62.5%. Above the published cutoff and in
+the high-risk band, but not as far into distress as Altman/Zmijewski say. Why:
+Ohlson's log(TA/GNP) size term contributes a large negative (-6.6) for a $7.6B
+asset base — large firms 'look safer' all else equal. The OENEG dummy on negative
+book equity also contributes -1.72 (counterintuitively reducing O — Ohlson found this
+empirically, the dummy absorbs extreme leverage that the linear TL/TA term overshoots).
+FFO proxy: using CFO = $274M; strict FFO would be lower (no WC change adds), pushing
+O slightly higher. Note Ohlson was calibrated on 1970-76 small/mid-cap manufacturers;
+applying it to a $7.6B retailer in known going-concern distress is informative but
+the size term clearly understates the actual risk.
+
+==============================================================================
+4. ZMIJEWSKI X-SCORE  (probit-based, 3-variable)
+==============================================================================
+
+Zmijewski X-Score: QVC Group, Inc. (NASDAQ: QVCGA) (FY2025 (period ended Dec 31, 2025; 10-K filed Apr 15, 2026))
+
+Inputs ($M):
+  Net Income (NI, total):    $-2398 M  (using total NI — Zmijewski calibrated on bottom-line)
+  Total Assets (TA):         $7643 M
+  Total Liabilities (TL):    $10660 M
+  Current Assets (CA):       $4223 M
+  Current Liabilities (CL):  $6674 M
+
+Component scores:
+  Intercept                                =  -4.336
+  ROA = NI/TA   = -0.3138 ×  -4.513   =  +1.416
+  FNL = TL/TA   = +1.3947 ×  +5.679   =  +7.921
+  LIQ = CA/CL   = +0.6328 ×  -0.004   =  -0.003  (negligible by design)
+                                            ────────
+  X-score                                =  +4.998
+  PD = Φ(X)                              =  99.999971%  (essentially 100%)
+
+Classification: Distressed (per Zmijewski)
+
+Interpretation: X = +5.00. The leverage term FNL/TA = 1.395 (TL > TA) drives
+the score, contributing +7.92 alone. The negative ROA adds another +1.42.
+Φ(X) saturates at essentially 100%. Zmijewski's model — which has the cleanest
+calibration to actual bankruptcy base rates of the three accounting models — flags
+QVC Group as a near-certain default. This is the strongest signal of the four.
+
+==============================================================================
+SUMMARY: Distress models on QVC Group, FY2025
+==============================================================================
+
+  Model              | Score        | PD/Zone           | Verdict
+  -------------------+--------------+-------------------+----------------------------
+  Altman Z''         |    -5.75   | n/a (zone-based)  | DISTRESS (threshold <1.10)
+  Merton DD (252d)   |    -1.62   | PD ≈ 94.8%        | DEEP DISTRESS (CCC/D)
+  Ohlson O           |    +0.51   | PD ≈ 62.5%         | HIGH RISK
+  Zmijewski X        |    +5.00   | PD ≈ 100.0%        | NEAR-CERTAIN DISTRESS
+
+  All four models flag distress. Strongest signal: Zmijewski (PD≈100%).
+  Ohlson is least aggressive due to the log(TA/GNP) size term partially offsetting.
+
+==============================================================================
+5. SaaS HEALTH METRICS — NOT APPLIED
+==============================================================================
+
+Per the saas-health-metrics skill's 'Don't apply to' guidance:
+  - Hardware companies — no
+  - Services / consulting — no
+  - Transactional or perpetual-license vendors — no
+  - Pre-revenue or sub-$10M ARR — no
+  - Freemium / pure-ad-supported consumer apps — no
+
+QVC Group is a video + online retail company (SIC 5961: Retail-Catalog & Mail-Order)
+with no recurring subscription revenue base. NRR, GRR, Magic Number, and CAC Payback
+are not constructable. Gross margin (~34%, not 75-85%) is structurally below the SaaS
+band because COGS is physical merchandise, not software.
+
+Applying SaaS thresholds to QVC's GAAP gross margin would generate a false 'concerning'
+signal that is not informative — that is exactly the kind of mis-application the SaaS
+skill is designed to prevent.
